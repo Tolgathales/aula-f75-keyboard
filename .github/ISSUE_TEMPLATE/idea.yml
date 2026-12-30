@@ -1,0 +1,11 @@
+name: Idea - Öneri
+description: Suggest something. Bir öneri yaz.
+title: "Idea / Öneri: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like? / Ne istersin?
+    validations:
+      required: true

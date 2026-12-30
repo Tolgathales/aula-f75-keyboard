@@ -1,0 +1,28 @@
+name: Problem or result - Sorun ya da sonuç
+description: Something is wrong, or everything works. Bir sorun var ya da her şey çalışıyor.
+title: "F75: "
+labels: [bug]
+body:
+  - type: textarea
+    id: detail
+    attributes:
+      label: What happened? / Ne oldu?
+      description: What did you press, what did you expect, what did you see? Paste a screenshot here if you can. Neye bastın, ne bekledin, ne gördün? Varsa ekran görüntüsünü buraya yapıştır.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System / Sistem
+      description: The Feedback button fills this in. Geri bildirim düğmesi burayı kendisi doldurur.
+      placeholder: Windows 11, Edge, version 0.9.1, tall Enter
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection / Bağlantı
+      options:
+        - USB cable / USB kablo
+        - 2.4G receiver / 2.4G alıcı
+        - Not connected / Bağlanmadı
