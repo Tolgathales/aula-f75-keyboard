@@ -4,6 +4,8 @@
 
 **AULA F75 için ışık, tuş ve makro ayarları, doğrudan tarayıcında.**
 
+### [▶ Programı aç](https://tolgathales.github.io/aula-f75-keyboard/)
+
 Ücretsiz, açık kaynak, kurulum istemez. **[English](README.md)**
 
 <img src="docs/hero.webp" alt="Farklı renklerde AULA F75 klavyeler ve hareketli ışık efektleri" width="100%">
@@ -13,7 +15,7 @@
 ## Nasıl çalışır?
 
 1. Klavyeyi **USB kablosuyla** tak, arkadaki anahtarı **kablolu** konuma al.
-2. Programı bilgisayarda **Microsoft Edge ya da Google Chrome** ile aç. Adres, bu sayfadaki **About** kutusunda.
+2. **[Programı aç](https://tolgathales.github.io/aula-f75-keyboard/)**, bilgisayarda **Microsoft Edge ya da Google Chrome** ile.
 3. **Klavyemi bul**'a bas ve listeden seç. Program tuş düzenini tanır ve hazır olur.
 
 <img src="docs/how-tr.webp" alt="Adım adım: bağla, rengini seç, efekt seç, kaydet, tuşları boya, görev ver, kısayolları gör" width="100%">

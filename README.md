@@ -4,6 +4,8 @@
 
 **Lighting, key and macro settings for the AULA F75, right in your browser.**
 
+### [▶ Open the program](https://tolgathales.github.io/aula-f75-keyboard/)
+
 Free, open source, nothing to install. **[Türkçe](README.tr.md)**
 
 <img src="docs/hero.webp" alt="AULA F75 keyboards in different colours with moving light effects" width="100%">
@@ -13,7 +15,7 @@ Free, open source, nothing to install. **[Türkçe](README.tr.md)**
 ## How it works
 
 1. Plug the keyboard in with its **USB cable** and set the switch on the back to **wired**.
-2. Open the program in **Microsoft Edge or Google Chrome** on a computer. The address is in the **About** box of this page.
+2. **[Open the program](https://tolgathales.github.io/aula-f75-keyboard/)** in **Microsoft Edge or Google Chrome** on a computer.
 3. Press **Find my keyboard** and choose it in the list. The program recognises your key layout and is ready.
 
 <img src="docs/how-en.webp" alt="Step by step: connect, choose colour, pick an effect, save, paint keys, assign a key, see shortcuts" width="100%">
