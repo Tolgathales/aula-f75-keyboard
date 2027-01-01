@@ -1,5 +1,5 @@
 {
-  "surum": "1.1",
-  "tr": ["Kablosuzda uyku süresi ve Esc yanındaki ışık artık değiştirilebiliyor"],
-  "en": ["Sleep time on wireless and the light next to Esc can now be changed"]
+  "surum": "1.1.1",
+  "tr": ["Bağlantı düğmesindeki yanlış açıklama kaldırıldı","Kablosuzda uyku süresi ve Esc yanındaki ışık artık değiştirilebiliyor"],
+  "en": ["Removed a wrong hint on the connection button","Sleep time on wireless and the light next to Esc can now be changed"]
 }
